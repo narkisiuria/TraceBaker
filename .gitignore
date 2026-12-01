@@ -1,1 +1,16 @@
 ﻿# cub: ignored paths
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Rust
+target/
+Cargo.lock
+
+# Project Data (Keep folders, ignore contents)
+plans/*.json
+reports/*.json
+!plans/.gitkeep
+!reports/.gitkeep
